@@ -1,7 +1,6 @@
 # macdiag
 
-small mac hardware check in c and arm64 assembly. no sudo, no installs.
-
+small mac hardware check in c and arm64 assembly. 
 - battery: health and cycles
 - disk: space, errors, smart, writes 256 mb and reads it back
 - ram: fills some free ram with patterns and checks it
@@ -15,7 +14,7 @@ small mac hardware check in c and arm64 assembly. no sudo, no installs.
 clang -O2 macdiag.c core.s -framework IOKit -framework AppKit -framework AudioToolbox -framework CoreAudio -o macdiag
 ```
 
-## use
+## usage
 
 ```
 ./macdiag
@@ -24,7 +23,7 @@ clang -O2 macdiag.c core.s -framework IOKit -framework AppKit -framework AudioTo
 ./macdiag all
 ```
 
-plain `./macdiag` runs the first four. lines with `!` are problems. exit code is 1 if it found any.
+
 
 ## limits
 
